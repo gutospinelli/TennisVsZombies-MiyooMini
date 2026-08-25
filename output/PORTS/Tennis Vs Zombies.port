@@ -1,0 +1,9 @@
+#!/bin/sh
+export LD_LIBRARY_PATH="/mnt/SDCARD/.tmp_update/lib:/usr/lib:/lib:$LD_LIBRARY_PATH"
+if [ -d "/mnt/SDCARD/Roms/PORTS/Games/TennisVsZombies" ]; then
+    cd /mnt/SDCARD/Roms/PORTS/Games/TennisVsZombies
+    ./TennisVsZombies
+else
+    cd "$(dirname "$0")/Games/TennisVsZombies" 2>/dev/null || cd "$(dirname "$0")"
+    ./TennisVsZombies
+fi

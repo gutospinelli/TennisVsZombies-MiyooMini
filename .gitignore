@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build artifacts
+*.o
+*.elf
+*.bin
+*.chd
+*.cue
+*.pbp
+game_test
+TennisVsZombies_Miyoo
+
+# Temporary directories
+temp_sfx_wav/
+build/
